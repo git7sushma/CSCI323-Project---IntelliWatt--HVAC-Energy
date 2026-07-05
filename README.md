@@ -1,4 +1,4 @@
-# CSCI323-Project---IntelliWatt--HVAC-Energy
+# IntelliWatt--HVAC-Energy Project
 Explainable AI system for HVAC energy prediction, anomaly detection, and smart building energy management.
 
 Project Overview
